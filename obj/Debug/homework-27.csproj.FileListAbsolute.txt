@@ -1,0 +1,7 @@
+C:\Users\синус\Desktop\Практические ОАиП\homework-27\bin\Debug\homework-27.exe.config
+C:\Users\синус\Desktop\Практические ОАиП\homework-27\bin\Debug\homework-27.exe
+C:\Users\синус\Desktop\Практические ОАиП\homework-27\bin\Debug\homework-27.pdb
+C:\Users\синус\Desktop\Практические ОАиП\homework-27\obj\Debug\homework-27.csproj.AssemblyReference.cache
+C:\Users\синус\Desktop\Практические ОАиП\homework-27\obj\Debug\homework-27.csproj.CoreCompileInputs.cache
+C:\Users\синус\Desktop\Практические ОАиП\homework-27\obj\Debug\homework-27.exe
+C:\Users\синус\Desktop\Практические ОАиП\homework-27\obj\Debug\homework-27.pdb
